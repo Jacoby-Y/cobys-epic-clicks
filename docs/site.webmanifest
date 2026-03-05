@@ -1,0 +1,13 @@
+{
+  "name": "Coby's Epic Clicks",
+  "short_name": "Coby's Epic Clicks",
+  "description": "Clicks per second (CPS) tester with live charts, profiles, and a leveling system.",
+  "start_url": "/cobys-epic-clicks/",
+  "scope": "/cobys-epic-clicks/",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
+  "lang": "en",
+  "categories": ["games", "utilities"],
+  "icons": []
+}
